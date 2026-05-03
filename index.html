@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Election Process Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div id="app">
+  <div class="header">
+    <h1>Election Process Guide</h1>
+    <p>Ask anything about how elections work — from voter registration to results certification.</p>
+  </div>
+
+  <div class="chat-messages" id="chat">
+    <div class="msg bot">
+      <div class="avatar bot">E</div>
+      <div class="bubble">
+        Welcome! I'm here to help you understand how elections work. You can ask me about any stage of the election process — from registering to vote, to how ballots are counted and results are certified.<br><br>
+        Try one of the topics below, or type your own question.
+        <div class="pill-row">
+          <span class="pill">Voter registration</span>
+          <span class="pill">Primary elections</span>
+          <span class="pill">Election day</span>
+          <span class="pill">Ballot counting</span>
+          <span class="pill">Certification</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="quick-btns">
+    <button class="q-btn" onclick="ask('How does voter registration work?')">How does voter registration work?</button>
+    <button class="q-btn" onclick="ask('What happens on election day?')">What happens on election day?</button>
+    <button class="q-btn" onclick="ask('Show me the full election timeline')">Show me the full election timeline</button>
+    <button class="q-btn" onclick="ask('How are votes counted?')">How are votes counted?</button>
+    <button class="q-btn" onclick="ask('What is the Electoral College?')">What is the Electoral College?</button>
+    <button class="q-btn" onclick="ask('How are results certified?')">How are results certified?</button>
+  </div>
+
+  <div class="input-row">
+    <input id="userInput" type="text" placeholder="Ask about any part of the election process…" onkeydown="if(event.key==='Enter')sendMsg()" />
+    <button id="sendBtn" onclick="sendMsg()">Send</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
